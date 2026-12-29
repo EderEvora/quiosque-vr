@@ -10584,6 +10584,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Interactable_Garrafa
       objectReference: {fileID: 0}
+    - target: {fileID: 7774344186399642229, guid: 1bb7642ebf8d0a34aa23fc586ea87e6a, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8090891674275893548, guid: 1bb7642ebf8d0a34aa23fc586ea87e6a, type: 3}
       propertyPath: m_RootOrder
       value: 15
@@ -58422,6 +58426,10 @@ PrefabInstance:
     - target: {fileID: 7452897318300061498, guid: 9e398bed3fed9b94ebd1cfed451d1345, type: 3}
       propertyPath: m_Name
       value: Interactable_Caneca
+      objectReference: {fileID: 0}
+    - target: {fileID: 7452897318300061498, guid: 9e398bed3fed9b94ebd1cfed451d1345, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8989916422610390115, guid: 9e398bed3fed9b94ebd1cfed451d1345, type: 3}
       propertyPath: m_RootOrder

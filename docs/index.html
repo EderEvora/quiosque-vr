@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiosque VR | Éder Évora</title>
+<style>
+:root{color-scheme:light dark;--fundo:#f3f7f6;--texto:#17302e;--cor:#0f6e68;--nota:#fff1b8;--notat:#4a3b00}
+@media(prefers-color-scheme:dark){:root{--fundo:#10201f;--texto:#e3efed;--cor:#6fd0c6;--nota:#4a3b00;--notat:#fff1b8}}
+body{margin:0 auto;max-width:46rem;padding:1.5rem;background:var(--fundo);color:var(--texto);font:1.05rem/1.6 system-ui,sans-serif}
+h1,h2{color:var(--cor);line-height:1.2}
+h2{margin-top:2.5rem;border-bottom:2px solid var(--cor)}
+a{color:var(--cor)}
+img{max-width:100%;border-radius:6px}
+figure{margin:1.5rem 0}
+mark{background:var(--nota);color:var(--notat)}
+code{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+
+<h1>Quiosque VR: Project 2, One More Cup of Coffee</h1>
+<p>Éder Évora, n.º 5722, Universidade do Mindelo</p>
+<figure><img src="img/geral.png" alt="Vista geral do quiosque"><figcaption>O quiosque no átrio.</figcaption></figure>
+
+<h2>Introdução e utilização</h2>
+<p>Um quiosque de comida e bebidas, com trabalhador, letreiro de preços e objetos que se podem agarrar, largar e atirar. Vende café, garrafas, canecas, fruta, bolos, croissants, donuts, hambúrgueres e pizza.</p>
+<ul>
+<li>Meter a mão num objeto e manter o gatilho (no simulador, o botão esquerdo) para o agarrar.</li>
+<li>Tocar no botão laranja para criar um croissant e no vermelho para criar uma caneca.</li>
+<li>Tocar no trabalhador para o ouvir falar.</li>
+<li>No simulador: <b>1</b> corpo, <b>2</b> mão esquerda, <b>3</b> mão direita, <b>WASD</b> mover, rato olhar.</li>
+</ul>
+<figure><img src="img/agarrar.png" alt="Mão a agarrar um objeto"><figcaption>Agarrar um objeto.</figcaption></figure>
+<figure><img src="img/gerador(croissant).png" alt="Objetos criados pelo botão"><figcaption>Objetos criados por um botão.</figcaption></figure>
+<figure><img src="img/trabalhador.png" alt="Trabalhador do quiosque"><figcaption>O trabalhador (MakeHuman e Mixamo).</figcaption></figure>
+<figure><img src="img/luz_ligada.png" alt="Iluminação nova"><figcaption>Duas luzes novas: balcão e letreiro.</figcaption></figure>
+
+<h2>Código e instalação</h2>
+<p>Repositório: https://github.com/EderEvora/quiosque-vr
+<p>Versões: Unity 2021.3.6f1 e VRTK 4 (pacotes Tilia; versões exatas em <code>Packages/manifest.json</code>).</p>
+<ol>
+<li>Descarregar o repositório e abri-lo no Unity Hub.</li>
+<li>Abrir a cena <code>Assets/Scenes/Quiosque</code>.</li>
+<li>Simulador: ativar <code>CameraRigs.SpatialSimulator</code>, desativar <code>CameraRigs.UnityXRPluginFramework</code> e carregar em Play.</li>
+<li>Quest: inverter essas duas opções, mudar a plataforma para Android em Build Settings, adicionar a cena e usar Build and Run.</li>
+</ol>
+
+<h2>Requisitos</h2>
+<h3>5 modelos próprios</h3>
+<ol><li>Caneca</li><li>Garrafa</li><li>Letreiro</li><li>Caixa registadora</li><li>Banco</li></ol>
+<figure><img src="img/proprio(caneca).png" alt="Caneca"><figcaption>Caneca</figcaption></figure>
+<figure><img src="img/proprio(garrafa).png" alt="Garrafa"><figcaption>Garrafa</figcaption></figure>
+<figure><img src="img/proprio(letreiro).png" alt="Letreiro"><figcaption>Letreiro</figcaption></figure>
+<figure><img src="img/proprio(caixa).png" alt="Caixa registadora"><figcaption>Caixa registadora</figcaption></figure>
+<figure><img src="img/proprio(banco).png" alt="Banco"><figcaption>Banco</figcaption></figure>
+
+<h3>15 modelos da web</h3>
+<p>Do <a href="https://kenney.nl/assets/food-kit">Food Kit, de Kenney</a> (CC0).</p>
+<ol><li>apple</li><li>banana</li><li>burger</li><li>cake</li><li>croissant</li><li>donut</li><li>orange</li><li>pizza</li><li>bottle-ketchup</li><li>bottle-musterd</li><li>bread</li><li>chocolate</li><li>cookie</li><li>fries</li><li>cake-birthday</li></ol>
+<figure><img src="img/web(agarraveis).png" alt="Modelos da web agarráveis"><figcaption>Modelos da web agarráveis.</figcaption></figure>
+<figure><img src="img/web(inagarraveis).png" alt="Modelos da web de decoração"><figcaption>Modelos da web de decoração.</figcaption></figure>
+<figure><img src="img/web(bolo_ilustrativo).png" alt="Bolo em exposição"><figcaption>Bolo animado em exposição (cake-birthday).</figcaption></figure>
+
+<h3>10 objetos agarráveis</h3>
+<ol><li>Caneca</li><li>Garrafa</li><li>Maçã</li><li>Banana</li><li>Hambúrguer</li><li>Croissant</li><li>Bolo</li><li>Donut</li><li>Laranja</li><li>Pizza</li></ol>
+
+<h3>Interações, animações, sons e luzes</h3>
+<ul>
+<li>Geradores: croissants e canecas.</li>
+<li>Animações: ventoinha e bolo em exposição.</li>
+<li>Som ambiente e 4 sons de interação: copo, pancada suave, campainha e máquina de café. Também a voz do trabalhador.</li>
+<li>Luzes novas: <code>LuzBalcao</code> e <code>LuzLetreiro</code>.</li>
+</ul>
+
+<h2>Outros recursos</h2>
+<ul>
+<li>Projeto inicial fornecido na cadeira: <a href="https://assetstore.unity.com/packages/3d/props/coffeeshopstarter-pack-160914">CoffeeShop Starter Pack</a> e modelo do átrio CDRLC.</li>
+<li>Sons do <a href="https://pixabay.com/service/license-summary/">Pixabay</a>:
+  <ul>
+    <li><a href="https://pixabay.com/sound-effects/household-cofee-shop-ambience-59432/">Cofee shop Ambience</a>, de aidansamuel (Freesound): som ambiente</li>
+    <li><a href="https://pixabay.com/sound-effects/film-special-effects-glass-clinking-92385/">Glass Clinking</a>, de esperri (Freesound): copo e garrafa</li>
+    <li><a href="https://pixabay.com/sound-effects/nature-applesdroppingthudinaforest-106695/">ApplesDroppingThudinaForest</a>, de kvgarlic (Freesound): queda da comida</li>
+    <li><a href="https://pixabay.com/sound-effects/film-special-effects-bell-98033/">Bell</a>, de SamsterBirdies (Freesound): botão dos croissants</li>
+    <li><a href="https://pixabay.com/sound-effects/household-coffee-machine-40834/">Coffee machine</a>, de sofiamadeira (Freesound): botão do café</li>
+  </ul>
+</li>
+<li>Voz do trabalhador: gravada por mim.</li>
+<li>Trabalhador: <a href="https://www.makehumancommunity.org">MakeHuman</a>; animação Breathing Idle do <a href="https://www.mixamo.com">Mixamo</a>.</li>
+</ul>
+
+<h2>Desempenho</h2>
+<figure><img src="img/fps.png" alt="Estatísticas do Unity"><figcaption>Medição no computador, no editor do Unity.</figcaption></figure>
+<p><mark>[FPS observados: parado, a olhar para o quiosque todo e depois de criar 10 objetos]</mark></p>
+
+</body>
+</html>
